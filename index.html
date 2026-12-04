@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aguanova | El ciclo del agua y hábitos sencillos para cuidar ríos y mares</title>
+<meta name="description" content="Aguanova es un espacio de lectura independiente sobre el agua: cómo viaja entre el cielo, los ríos y el mar, y qué hábitos cotidianos ayudan a cuidarla. An independent reading space about water.">
+
+<!-- Google AdSense / Google Ads script: pega aquí tu código / paste your site code here (inside head) -->
+<!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{--deep:#03396C;--aqua:#00B4D8;--aqua-d:#0089A8;--sun:#FFB703;--pale:#E8F8FC;--white:#fff;--text:#16385A;--muted:#52708B;--line:#CFE8F0;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans',system-ui,sans-serif;background:var(--white);color:var(--text);line-height:1.78;font-size:17px;width:100%;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--aqua-d)}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2,h3{font-family:'Lexend',system-ui,sans-serif;font-weight:600;line-height:1.15;color:var(--deep);letter-spacing:-.015em}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 28px}
+.narrow{max-width:800px}
+.en{font-style:italic;color:var(--muted);font-size:.93em}
+header{background:var(--white);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--deep)}
+.brand span{font-family:'Lexend',sans-serif;font-weight:700;font-size:1.6rem}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.93rem}
+nav a:hover{color:var(--aqua-d)}
+.hero{background:linear-gradient(180deg,var(--pale) 0%,#fff 100%);padding:64px 0 40px;text-align:center}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.5rem);max-width:900px;margin:0 auto 16px}
+.hero h1 em{font-style:normal;color:var(--aqua-d)}
+.hero p{color:var(--muted);font-size:1.13rem;max-width:660px;margin:0 auto 8px}
+.hero .en{display:block;margin-bottom:26px}
+.btn{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;padding:15px 32px;border-radius:50px;font-family:'Lexend',sans-serif;font-weight:500;transition:background .2s}
+.btn:hover{background:var(--aqua-d)}
+.drops{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:46px auto 0}
+.drop{overflow:hidden;background:#8fd3e4;height:300px;border-radius:50% 50% var(--r) var(--r) / 38% 38% var(--r) var(--r)}
+.drop:nth-child(2){height:340px;margin-top:-20px}
+.drop img{width:100%;height:100%;object-fit:cover}
+section{padding:80px 0}
+.tint{background:var(--pale)}
+.sec-head{max-width:720px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(2rem,3.6vw,2.8rem);margin-bottom:12px}
+.sec-head p{color:var(--muted)}
+.intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.intro h2{font-size:clamp(2rem,3.4vw,2.7rem)}
+.intro p{margin-bottom:18px;color:var(--muted)}
+.short{background:var(--pale);border-left:4px solid var(--aqua);border-radius:0 12px 12px 0;padding:14px 20px;color:var(--text);font-size:.96rem}
+.short b{color:var(--aqua-d)}
+.cycle{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px;max-width:880px;margin:0 auto}
+.cycle svg{width:100%;height:auto;display:block}
+.cycle p{margin:14px 0 0;text-align:center;color:var(--muted);font-size:.95rem}
+.phases{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.ph{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:24px 20px}
+.ph b{display:block;font-family:'Lexend',sans-serif;color:var(--aqua-d);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.ph h3{font-size:1.25rem;margin-bottom:6px}
+.ph p{font-size:.94rem;color:var(--muted);line-height:1.6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.split.flip .pic{order:2}
+.pic{border-radius:var(--r);overflow:hidden;background:#8fd3e4}
+.pic img{width:100%;height:100%;min-height:430px;object-fit:cover}
+.split h2{font-size:clamp(1.9rem,3.2vw,2.6rem);margin-bottom:14px}
+.split p{color:var(--muted);margin-bottom:16px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rm{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;border-top:6px solid var(--aqua)}
+.rm:nth-child(2){border-top-color:var(--deep)}
+.rm:nth-child(3){border-top-color:var(--sun)}
+.rm h3{font-size:1.5rem;margin-bottom:10px}
+.rm ul{list-style:none}
+.rm li{padding:6px 0 6px 26px;position:relative;color:var(--muted);font-size:.97rem}
+.rm li::before{content:"";position:absolute;left:2px;top:15px;width:11px;height:6px;border-left:3px solid var(--aqua);border-bottom:3px solid var(--aqua);transform:rotate(-45deg)}
+.rm li span{display:block;font-size:.88rem;font-style:italic;color:#7C96AA}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+.dy{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 12px;text-align:center}
+.dy b{display:block;font-family:'Lexend',sans-serif;font-size:1.5rem;color:var(--aqua-d)}
+.dy strong{display:block;font-size:.92rem;color:var(--deep);margin:2px 0 4px;line-height:1.3}
+.dy span{display:block;font-size:.8rem;color:var(--muted);line-height:1.4;font-style:italic}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:.96rem;vertical-align:top}
+th{background:var(--deep);color:#fff;font-family:'Lexend',sans-serif;font-weight:500}
+tr:last-child td{border-bottom:none}
+td:first-child{font-weight:600;color:var(--deep)}
+td i{display:block;color:var(--muted);font-size:.88rem}
+.gal{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.gal figure{margin:0}
+.gal .ph2{border-radius:var(--r);overflow:hidden;background:#8fd3e4}
+.gal img{width:100%;height:260px;object-fit:cover}
+.gal figcaption{font-size:.93rem;color:var(--muted);padding-top:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.06rem;list-style:none;display:flex;justify-content:space-between;gap:20px;color:var(--deep);font-family:'Lexend',sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--aqua-d)}
+details[open] summary::after{content:"\2212"}
+details p{margin-top:12px;color:var(--muted)}
+.ad-slot{width:100%;max-width:1200px;margin:0 auto;padding:30px 28px;min-height:120px;text-align:center}
+.disclaimer{background:var(--pale);border:1px solid var(--line);border-left:5px solid var(--aqua);border-radius:var(--r);padding:30px 34px}
+.disclaimer h3{font-size:1.4rem;margin-bottom:10px}
+.disclaimer p{color:var(--muted);font-size:.95rem;margin-bottom:10px}
+footer{background:var(--deep);color:#A9C6DD;padding:56px 0 32px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;margin-bottom:32px}
+footer .brand,footer .brand span{color:#fff}
+.foot p{max-width:430px;font-size:.95rem;margin-top:14px}
+.foot ul{list-style:none}
+.foot li{margin-bottom:10px}
+.foot a{color:#fff;text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.16);padding-top:20px;font-size:.88rem}
+@media(max-width:960px){
+nav{display:none}
+.intro,.split{grid-template-columns:1fr;gap:30px}
+.split.flip .pic{order:0}
+.drop{height:200px}.drop:nth-child(2){height:230px}
+.phases{grid-template-columns:1fr 1fr}
+.rooms,.gal{grid-template-columns:1fr}
+.week{grid-template-columns:repeat(4,1fr)}
+.gal img{height:230px}
+.pic img{min-height:280px}
+section{padding:54px 0}
+}
+@media(max-width:560px){.week{grid-template-columns:repeat(2,1fr)}.phases{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio" aria-label="Aguanova, inicio">
+      <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#00B4D8"/><path d="M20 7c6 8 9 12 9 17a9 9 0 0 1-18 0c0-5 3-9 9-17z" fill="#fff"/><path d="M15 26a5 5 0 0 0 5 5" fill="none" stroke="#00B4D8" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Aguanova</span>
+    </a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre nosotros</a></li>
+        <li><a href="#ciclo">Ciclo del agua</a></li>
+        <li><a href="#habitos">Hábitos</a></li>
+        <li><a href="#reto">Reto de 7 días</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<div class="hero">
+  <div class="wrap">
+    <h1>El agua viaja. <em>Cuidémosla en cada tramo.</em></h1>
+    <p>Aguanova es un espacio de lectura independiente sobre el agua. Explicamos cómo se mueve entre el cielo, los ríos y el mar, y qué hábitos sencillos del día a día ayudan a cuidarla.</p>
+    <span class="en" lang="en">An independent reading space about water: how it travels between sky, rivers and sea, and simple habits that help protect it.</span>
+    <a class="btn" href="#sobre">Empezar a leer</a>
+    <div class="drops" role="img" aria-label="Tres fotografías de agua: río, ola y gotas">
+      <div class="drop"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=600&q=80" alt="Río entre árboles verdes" loading="eager"></div>
+      <div class="drop"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=600&q=80" alt="Olas del mar rompiendo en la costa" loading="eager"></div>
+      <div class="drop"><img src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=600&q=80" alt="Gotas de agua sobre una superficie" loading="eager"></div>
+    </div>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap intro">
+    <h2>Por qué existe Aguanova</h2>
+    <div>
+      <p>El agua es tan cotidiana que casi nunca pensamos en ella: abrimos el grifo y sale. Pero el agua que usamos en casa viene de ríos, lagos o acuíferos, y el agua que tiramos por el desagüe, tarde o temprano, acaba de nuevo en ríos y mares.</p>
+      <p>Aguanova nació para conectar esos puntos con claridad. Cada artículo explica una idea sencilla, como el ciclo del agua o los pequeños cambios en casa que reducen el consumo, para que cuidar el agua sea fácil y no una carga.</p>
+      <p>No vendemos productos, sistemas de ahorro ni servicios, y no ofrecemos asesoramiento técnico. Compartimos información general, con la esperanza de que cada gota cuente.</p>
+      <div class="short" lang="en"><b>In short:</b> Aguanova links water at home with rivers and seas, in plain language. We sell nothing; we share general knowledge and simple habits.</div>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 1: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="1111111111" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="ciclo" class="tint" style="padding-top:56px">
+  <div class="wrap">
+    <div class="sec-head"><h2>El ciclo del agua en una imagen</h2><p>El agua no se gasta: cambia de forma y de lugar. <span class="en" lang="en">Water is not used up; it changes form and place.</span></p></div>
+    <div class="cycle">
+      <svg viewBox="0 0 760 300" role="img" aria-label="Esquema del ciclo del agua: evaporación, nubes, lluvia, río y mar">
+        <rect width="760" height="300" rx="16" fill="#EAF8FC"/>
+        <path d="M0 230h280c60 0 90-30 150-30s90 40 140 40 120-10 190-10v70H0z" fill="#4FC3DD"/>
+        <path d="M280 230c60-10 90-60 160-70" stroke="#2A9AB8" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M60 230l90-110 80 110z" fill="#7FA48E"/><path d="M130 230l80-80 70 80z" fill="#5E8C73"/>
+        <ellipse cx="260" cy="60" rx="70" ry="30" fill="#fff"/><ellipse cx="310" cy="72" rx="50" ry="24" fill="#fff"/><ellipse cx="220" cy="74" rx="46" ry="22" fill="#fff"/>
+        <g stroke="#00B4D8" stroke-width="3" stroke-linecap="round"><path d="M240 112l-6 22M262 118l-6 22M284 112l-6 22"/></g>
+        <g stroke="#FFB703" stroke-width="3" stroke-linecap="round" fill="none"><path d="M620 210c-10-30 10-50 0-80M660 210c-10-30 10-50 0-80M700 210c-10-30 10-50 0-80"/></g>
+        <circle cx="690" cy="50" r="26" fill="#FFD166"/>
+        <g font-family="Noto Sans,sans-serif" font-size="14" fill="#03396C" font-weight="600" text-anchor="middle">
+          <text x="260" y="26">Nubes / Clouds</text><text x="190" y="170">Lluvia / Rain</text><text x="400" y="266" fill="#fff">Río / River</text><text x="660" y="266" fill="#fff">Mar / Sea</text><text x="650" y="112">Evaporación / Evaporation</text>
+        </g>
+      </svg>
+      <p>El sol calienta el mar, el agua sube como vapor, forma nubes y vuelve en forma de lluvia que alimenta los ríos. <span class="en" lang="en">The sun heats the sea, vapour rises, clouds form and rain feeds the rivers again.</span></p>
+    </div>
+    <div class="phases">
+      <div class="ph"><b>Paso 1</b><h3>Evaporación</h3><p>El calor convierte el agua de mares, ríos y suelos en vapor.</p></div>
+      <div class="ph"><b>Paso 2</b><h3>Condensación</h3><p>El vapor se enfría en el aire y forma nubes.</p></div>
+      <div class="ph"><b>Paso 3</b><h3>Precipitación</h3><p>El agua cae como lluvia, nieve o granizo.</p></div>
+      <div class="ph"><b>Paso 4</b><h3>Escorrentía</h3><p>El agua corre por la tierra, llena ríos y regresa al mar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div class="pic"><img src="https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=900&q=80" alt="Ondas en la superficie del agua" loading="lazy"></div>
+    <div>
+      <h2>Lo que pasa por el desagüe no desaparece</h2>
+      <p>Cuando lavamos, cocinamos o limpiamos, el agua usada viaja por tuberías hasta plantas de tratamiento y, después, vuelve a ríos y mares. Lo que echamos al fregadero o al inodoro puede dificultar ese trabajo y, en algunos casos, terminar en la naturaleza.</p>
+      <p>Por eso ayuda tanto la idea de «cuidar desde casa»: usar solo el agua necesaria, no tirar aceites, restos de comida, toallitas ni productos peligrosos por el desagüe, y llevar los residuos a los lugares adecuados.</p>
+      <p class="en" lang="en">What goes down the drain eventually returns to rivers and seas, so small choices at home matter.</p>
+    </div>
+  </div>
+</section>
+
+<section id="habitos" class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>Hábitos sencillos, habitación por habitación</h2><p>No hace falta cambiarlo todo. Elige un gesto y empieza. <span class="en" lang="en">Pick one habit and start.</span></p></div>
+    <div class="rooms">
+      <div class="rm"><h3>Cocina</h3><ul>
+        <li>Cierra el grifo mientras enjabonas los platos<span lang="en">Turn off the tap while scrubbing</span></li>
+        <li>Lava frutas y verduras en un recipiente<span lang="en">Wash produce in a bowl</span></li>
+        <li>Reutiliza el agua de lavado para las plantas, si es posible<span lang="en">Reuse water for plants</span></li>
+        <li>No tires aceite por el fregadero<span lang="en">Never pour oil down the sink</span></li></ul></div>
+      <div class="rm"><h3>Baño</h3><ul>
+        <li>Cierra el grifo al cepillarte los dientes<span lang="en">Tap off while brushing</span></li>
+        <li>Acorta un poco la ducha<span lang="en">Shorten showers a little</span></li>
+        <li>Revisa si hay goteos en grifos o cisternas<span lang="en">Check for leaks</span></li>
+        <li>No tires toallitas ni residuos al inodoro<span lang="en">No wipes or waste in the toilet</span></li></ul></div>
+      <div class="rm"><h3>Casa y jardín</h3><ul>
+        <li>Pon la lavadora cuando esté llena<span lang="en">Run full loads</span></li>
+        <li>Riega temprano o al atardecer<span lang="en">Water early or late in the day</span></li>
+        <li>Recoge agua de lluvia si es posible y está permitido<span lang="en">Collect rainwater where allowed</span></li>
+        <li>Barre en lugar de manguerear la acera<span lang="en">Sweep, don't hose</span></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="reto">
+  <div class="wrap">
+    <div class="sec-head"><h2>Reto de siete días</h2><p>Un gesto por día. Al final de la semana, ya tendrás hábitos nuevos. <span class="en" lang="en">One small habit a day for a week.</span></p></div>
+    <div class="week">
+      <div class="dy"><b>1</b><strong>Revisa goteos</strong><span>Check for leaks</span></div>
+      <div class="dy"><b>2</b><strong>Cierra el grifo al cepillarte</strong><span>Tap off while brushing</span></div>
+      <div class="dy"><b>3</b><strong>Ducha un poco más corta</strong><span>A slightly shorter shower</span></div>
+      <div class="dy"><b>4</b><strong>Lavadora llena</strong><span>Run only full loads</span></div>
+      <div class="dy"><b>5</b><strong>Reutiliza agua para plantas</strong><span>Reuse water for plants</span></div>
+      <div class="dy"><b>6</b><strong>Nada de aceite por el desagüe</strong><span>No oil down the drain</span></div>
+      <div class="dy"><b>7</b><strong>Cuéntaselo a alguien</strong><span>Share it with someone</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sec-head"><h2>De dónde viene y adónde va</h2><p>Un vistazo a cómo el agua conecta lugares distintos. <span class="en" lang="en">How water connects different places.</span></p></div>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Lugar</th><th>Qué papel tiene</th><th>Cómo podemos ayudar</th></tr></thead>
+        <tbody>
+          <tr><td>Montañas y nieve<i lang="en">Mountains and snow</i></td><td>Guardan agua que se libera poco a poco en primavera</td><td>Respetar la naturaleza y no dejar basura</td></tr>
+          <tr><td>Ríos y lagos<i lang="en">Rivers and lakes</i></td><td>Llevan agua a ciudades, campos y ecosistemas</td><td>No contaminarlos y usar el agua con cuidado</td></tr>
+          <tr><td>Acuíferos<i lang="en">Aquifers</i></td><td>Reservas de agua bajo tierra que se llenan con la lluvia</td><td>Evitar el derroche y vertidos peligrosos</td></tr>
+          <tr><td>Humedales<i lang="en">Wetlands</i></td><td>Filtran el agua y albergan mucha vida</td><td>Protegerlos y visitarlos con respeto</td></tr>
+          <tr><td>El mar<i lang="en">The sea</i></td><td>Recibe el agua de los ríos y regula el clima</td><td>Reducir plásticos y residuos que llegan a la costa</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head"><h2>Agua en imágenes</h2></div>
+    <div class="gal">
+      <figure><div class="ph2"><img src="https://images.unsplash.com/photo-1470114716159-e389f8712fda?auto=format&fit=crop&w=700&q=80" alt="Mar azul y calmado" loading="lazy"></div><figcaption>El mar recibe el agua de todos los ríos.</figcaption></figure>
+      <figure><div class="ph2"><img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055?auto=format&fit=crop&w=700&q=80" alt="Cascada rodeada de vegetación" loading="lazy"></div><figcaption>Las cascadas muestran la fuerza del agua.</figcaption></figure>
+      <figure><div class="ph2"><img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=700&q=80" alt="Peces de colores bajo el agua" loading="lazy"></div><figcaption>El agua limpia sostiene la vida.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="ad-slot">
+  <!-- Google ad unit 2: pega aquí tu código / paste your ad code here -->
+  <!--
+  <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="2222222222" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</div>
+
+<section id="faq" class="tint">
+  <div class="wrap narrow">
+    <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+    <details><summary>¿Aguanova vende sistemas de ahorro de agua u otros productos?</summary><p>No. Aguanova es un sitio informativo. No vendemos productos, instalaciones ni servicios de ningún tipo. <span class="en" lang="en">Aguanova is informational only and sells nothing.</span></p></details>
+    <details><summary>¿Realmente sirven los pequeños gestos?</summary><p>Sí. Un gesto aislado parece poco, pero cuando muchas personas lo repiten cada día, el efecto se multiplica. <span class="en" lang="en">Small habits multiply when many people share them.</span></p></details>
+    <details><summary>¿Por qué no debo tirar aceite por el desagüe?</summary><p>El aceite puede obstruir las tuberías y dificultar el tratamiento del agua. Lo mejor es dejarlo enfriar, guardarlo en un recipiente cerrado y llevarlo al punto de recogida de tu zona. <span class="en" lang="en">Cool it, store it and take it to a local collection point.</span></p></details>
+    <details><summary>¿Cómo sé si tengo una fuga en casa?</summary><p>Un grifo que gotea, un sonido constante en la cisterna o un aumento inesperado en la factura pueden ser señales. Si tienes dudas, consulta a un profesional cualificado. <span class="en" lang="en">If unsure, ask a qualified professional.</span></p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap narrow">
+    <div class="disclaimer" role="note">
+      <h3>Aviso legal / Disclaimer</h3>
+      <p>El contenido de Aguanova tiene fines exclusivamente informativos y educativos. No constituye asesoramiento técnico, medioambiental, de fontanería, legal ni de salud pública. Las normas sobre el uso del agua, el riego, la recogida de aguas de lluvia y la gestión de residuos varían según el lugar, por lo que debes consultar siempre a las autoridades locales y a profesionales cualificados. Las imágenes son solo ilustrativas y no representan ni promocionan ningún producto, marca o servicio. Aguanova no vende productos ni servicios y no ofrece garantías sobre los resultados de aplicar lo aquí explicado. Puede mostrarse publicidad de terceros, de cuyo contenido no somos responsables.</p>
+      <p lang="en">The content on Aguanova is provided for general informational and educational purposes only and is not technical, environmental, plumbing, legal or public-health advice. Rules on water use, irrigation, rainwater collection and waste vary by location, so always check with local authorities and qualified professionals. Images are used for illustration only and do not represent or endorse any product, brand or service. Aguanova does not sell products or services and makes no guarantees about results. Third-party advertising may appear on this site, and we are not responsible for its content.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio" aria-label="Aguanova, inicio">
+          <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#fff"/><path d="M20 7c6 8 9 12 9 17a9 9 0 0 1-18 0c0-5 3-9 9-17z" fill="#00B4D8"/><path d="M15 26a5 5 0 0 0 5 5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>Aguanova</span>
+        </a>
+        <p>Un espacio de lectura independiente sobre el agua, el ciclo natural y los hábitos para cuidarla. <span lang="en">An independent reading space about water.</span></p>
+      </div>
+      <ul>
+        <li><a href="privacy.html">Política de privacidad / Privacy Policy</a></li>
+        <li><a href="terms.html">Términos y condiciones / Terms &amp; Conditions</a></li>
+      </ul>
+    </div>
+    <div class="copy">&copy; 2026 Aguanova. Todos los derechos reservados. <span lang="en">All rights reserved.</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
